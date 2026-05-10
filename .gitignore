@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+logs/*
+!logs/.gitkeep
+!logs/archived/
+!logs/archived/.gitkeep
+envs/*
+!envs/.gitkeep
+nginx/conf.d/*
+!nginx/conf.d/.gitkeep
+
